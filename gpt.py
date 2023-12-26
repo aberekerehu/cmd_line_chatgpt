@@ -1,4 +1,5 @@
 #!/home/eli/workspace/gpt/venv/bin/python
+import utils.session
 import sys
 import os
 import openai
